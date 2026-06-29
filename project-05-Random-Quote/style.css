@@ -1,0 +1,57 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  font-family: 'Segoe UI', sans-serif;
+}
+.container { text-align: center; padding: 20px; max-width: 600px; width: 100%; }
+h1 { color: rgba(255,255,255,0.7); font-size: 1.1rem; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 30px; }
+.quote-card {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 20px;
+  padding: 45px 40px;
+  margin-bottom: 30px;
+  position: relative;
+  backdrop-filter: blur(10px);
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.quote-mark {
+  position: absolute;
+  top: 15px;
+  left: 25px;
+  font-size: 5rem;
+  color: rgba(255,255,255,0.15);
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+.quote-text {
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 1.8;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+.quote-author {
+  color: rgba(255,255,255,0.6);
+  font-size: 1rem;
+  font-weight: 600;
+}
+.btn {
+  padding: 14px 40px;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.btn:hover { background: rgba(255,255,255,0.3); transform: scale(1.05); }

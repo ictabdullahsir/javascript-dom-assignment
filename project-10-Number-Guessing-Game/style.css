@@ -1,0 +1,66 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  font-family: 'Segoe UI', sans-serif;
+}
+.container {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 24px;
+  padding: 40px;
+  width: 440px;
+  max-width: 95vw;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+h1 { color: #fff; font-size: 1.8rem; margin-bottom: 10px; }
+.subtitle { color: rgba(255,255,255,0.5); margin-bottom: 20px; }
+.attempts { color: #ffd32a; font-weight: 600; margin-bottom: 20px; font-size: 1rem; }
+.input-row { display: flex; gap: 10px; margin-bottom: 20px; }
+input[type="number"] {
+  flex: 1;
+  padding: 14px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1.1rem;
+  outline: none;
+  text-align: center;
+}
+input[type="number"]:focus { border-color: #ffd32a; }
+.btn {
+  padding: 14px 24px;
+  background: #ffd32a;
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn:hover { opacity: 0.85; transform: translateY(-2px); }
+.new-game { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.3); margin-top: 15px; width: 100%; }
+.message {
+  min-height: 50px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  transition: all 0.3s;
+}
+.message.high { color: #ff6b6b; }
+.message.low { color: #74b9ff; }
+.message.correct { color: #2ed573; font-size: 1.5rem; }
+.history { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; min-height: 20px; }
+.guess-tag {
+  background: rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.7);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}

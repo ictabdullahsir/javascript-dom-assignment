@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gradient Background Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎨 Gradient Generator</h1>
+    <div class="preview" id="preview"></div>
+    <div class="colors">
+      <div class="color-pick">
+        <label>Color 1</label>
+        <input type="color" id="color1" value="#ff6b6b" oninput="updateGradient()" />
+        <span id="hex1">#ff6b6b</span>
+      </div>
+      <div class="color-pick">
+        <label>Color 2</label>
+        <input type="color" id="color2" value="#4ecdc4" oninput="updateGradient()" />
+        <span id="hex2">#4ecdc4</span>
+      </div>
+    </div>
+    <select id="direction" onchange="updateGradient()">
+      <option value="to right">→ Left to Right</option>
+      <option value="to bottom">↓ Top to Bottom</option>
+      <option value="to bottom right">↘ Diagonal</option>
+      <option value="135deg">↗ Diagonal Reverse</option>
+    </select>
+    <div class="code-box" id="cssCode"></div>
+    <div class="buttons">
+      <button class="btn" onclick="randomGradient()">🎲 Random</button>
+      <button class="btn copy" onclick="copyCode()">📋 Copy CSS</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

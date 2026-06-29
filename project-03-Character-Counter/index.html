@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Character Counter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Character Counter</h1>
+    <textarea id="textArea" placeholder="Type something here..."></textarea>
+    <div class="stats">
+      <div class="stat-card">
+        <span class="stat-number" id="charCount">0</span>
+        <span class="stat-label">Characters</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" id="wordCount">0</span>
+        <span class="stat-label">Words</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" id="lineCount">0</span>
+        <span class="stat-label">Lines</span>
+      </div>
+    </div>
+    <button class="btn" onclick="clearText()">Clear</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
